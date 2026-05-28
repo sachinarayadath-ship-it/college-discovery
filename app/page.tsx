@@ -44,8 +44,10 @@ export default function Home() {
               </div>
             ))}
           </div>
-          <span className="text-white/40 text-sm">50,000+ students found their college here</span>
-        </div>
+<div className="flex items-center gap-4">
+  <span className="text-white/40 text-sm hidden sm:block">50,000+ students found their college here</span>
+  <span className="text-xs text-white/20 border border-white/10 px-3 py-1 rounded-full">Made by SACHIN A</span>
+</div>     
       </nav>
 
       {/* Hero */}
@@ -165,8 +167,8 @@ export default function Home() {
 
         {/* Footer note */}
         <p className="text-center text-white/20 text-xs mt-16">
-          Built with ❤️ for students navigating one of life's biggest decisions.
-        </p>
+  Built with ❤️ for students navigating one of life's biggest decisions · <span className="text-cyan-500/50">Made by SACHIN A</span>
+</p>
       </div>
     </main>
   );
