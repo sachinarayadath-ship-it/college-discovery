@@ -33,9 +33,9 @@ export default function Home() {
     <main className="min-h-screen bg-[#0a0a0f] text-white">
       {/* Navbar */}
       <nav className="border-b border-white/10 px-6 py-4 flex items-center justify-between sticky top-0 bg-[#0a0a0f]/90 backdrop-blur-sm z-10">
-        <span className="text-xl font-bold bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
-          🎓 CollegeFinder
-        </span>
+        <Link href="/" className="text-xl font-bold bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
+  🎓 CollegeFinder
+</Link>
         <div className="flex items-center gap-3">
           <div className="flex -space-x-2">
             {avatars.slice(0, 4).map((a, i) => (
