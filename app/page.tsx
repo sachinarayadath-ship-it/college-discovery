@@ -44,10 +44,11 @@ export default function Home() {
               </div>
             ))}
           </div>
-<div className="flex items-center gap-4">
-  <span className="text-white/40 text-sm hidden sm:block">50,000+ students found their college here</span>
-  <span className="text-xs text-white/20 border border-white/10 px-3 py-1 rounded-full">Made by SACHIN A</span>
-</div>     
+          <div className="flex items-center gap-4">
+            <span className="text-white/40 text-sm hidden sm:block">50,000+ students found their college here</span>
+            <span className="text-xs text-white/20 border border-white/10 px-3 py-1 rounded-full">Made by SACHIN A</span>
+          </div>
+        </div>
       </nav>
 
       {/* Hero */}
